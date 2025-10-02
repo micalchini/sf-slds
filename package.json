@@ -1,0 +1,14 @@
+{
+  "name": "my-lwc-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "watch": "lwc-services watch",
+    "build": "lwc-services build"
+  },
+  "devDependencies": {
+    "@lwc/engine": "^6.0.0",
+    "@lwc/eslint-plugin-lwc": "^3.2.0",
+    "lwc-services": "^5.1.0"
+  }
+}
